@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="d9d1d1e7c348f2108e9f76ec05013117" extends="sys_import_set_row" label="Historic NeeditData" max_length="40" name="x_58872_needit_historic_needitdata" type="collection">
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Craig Alston" label="Craig Alston" max_length="40" name="u_craig_alston" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Why not" label="Why not" max_length="40" name="u_why_not" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=The Download Works" label="The Download Works" max_length="40" name="u_the_download_works" type="string"/>
+    </element>
+</database>
